@@ -98,6 +98,8 @@ export const sessions = pgTable(
     lastSeenAt: timestamp("last_seen_at", { withTimezone: true }).notNull().defaultNow(),
     revokedAt: timestamp("revoked_at", { withTimezone: true }),
     revokedReason: text("revoked_reason"),
+    // Better Auth admin plugin: set while an administrator impersonates this session's user.
+    impersonatedBy: uuid("impersonated_by"),
     ...timestamps,
   },
   (table) => [

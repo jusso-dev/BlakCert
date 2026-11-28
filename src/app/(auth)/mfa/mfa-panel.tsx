@@ -15,10 +15,12 @@ export function MfaPanel() {
     setError(undefined);
     const result = await authClient.twoFactor.enable({
       password: String(formData.get("password")),
+      method: "totp",
     });
     if (result.error) return setError(result.error.message ?? "Could not start TOTP enrolment");
-    setTotpUri(result.data?.totpURI);
-    setRecoveryCodes(result.data?.backupCodes ?? []);
+    if (result.data?.method !== "totp") return setError("Could not start TOTP enrolment");
+    setTotpUri(result.data.totpURI);
+    setRecoveryCodes(result.data.backupCodes);
   }
 
   async function verifyTotp(formData: FormData) {
