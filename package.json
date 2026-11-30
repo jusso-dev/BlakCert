@@ -32,7 +32,7 @@
     "@modelcontextprotocol/sdk": "^1.32.0",
     "@opentelemetry/api": "^1.9.0",
     "@tanstack/react-query": "^5.83.0",
-    "@tanstack/react-table": "^8.21.3",
+    "@tanstack/react-table": "^9.3.1",
     "better-auth": "^1.7.29",
     "dotenv": "^17.2.3",
     "drizzle-orm": "^0.45.2",
