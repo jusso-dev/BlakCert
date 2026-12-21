@@ -41,7 +41,7 @@
     "next": "16.5.3",
     "node-cron": "^4.2.1",
     "pino": "^9.7.0",
-    "postgres": "^3.4.7",
+    "postgres": "^4.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-hook-form": "^7.93.0",
