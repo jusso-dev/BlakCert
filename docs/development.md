@@ -1,6 +1,6 @@
 # Local development
 
-Requirements: Node.js 22+, Docker, and npm.
+Requirements: Node.js 22.22.2+ (or 24.15.0+ / 26+), Docker, and npm.
 
 1. Copy `.env.example` to `.env.local` and replace every development secret.
 2. Run `docker compose up -d postgres minio`.
